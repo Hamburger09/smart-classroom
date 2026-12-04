@@ -1,0 +1,1232 @@
+{
+  "classroom": {
+    "status": {
+      "temp": 27.3,
+      "hum": 44.8,
+      "light": 412,
+      "noise": 0,
+      "motion": 0,
+      "occupied": 0,
+      "people": -1,
+      "lights": 1,
+      "fan": 0,
+      "window": 0,
+      "buzzer": 0,
+      "auto": 0,
+      "updatedAt": 1796360340000
+    },
+    "commands": {
+      "last": {
+        "cmd": "AUTO:1",
+        "by": "setup",
+        "ts": 1796353200000
+      }
+    },
+    "camera": {
+      "people": 0,
+      "ts": 1796353200000
+    },
+    "history": {
+      "sample-000": {
+        "ts": 1796353200000,
+        "temp": 23.6,
+        "hum": 54.7,
+        "light": 365,
+        "noise": 50,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-001": {
+        "ts": 1796353260000,
+        "temp": 23.8,
+        "hum": 52.3,
+        "light": 420,
+        "noise": 116,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-002": {
+        "ts": 1796353320000,
+        "temp": 23.9,
+        "hum": 53.5,
+        "light": 428,
+        "noise": 54,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-003": {
+        "ts": 1796353380000,
+        "temp": 23.9,
+        "hum": 53.8,
+        "light": 336,
+        "noise": 107,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-004": {
+        "ts": 1796353440000,
+        "temp": 24,
+        "hum": 54.2,
+        "light": 345,
+        "noise": 207,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-005": {
+        "ts": 1796353500000,
+        "temp": 24,
+        "hum": 53.6,
+        "light": 399,
+        "noise": 134,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-006": {
+        "ts": 1796353560000,
+        "temp": 23.9,
+        "hum": 52.3,
+        "light": 430,
+        "noise": 65,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-007": {
+        "ts": 1796353620000,
+        "temp": 23.9,
+        "hum": 52.7,
+        "light": 365,
+        "noise": 137,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-008": {
+        "ts": 1796353680000,
+        "temp": 24.1,
+        "hum": 54.5,
+        "light": 337,
+        "noise": 58,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-009": {
+        "ts": 1796353740000,
+        "temp": 24.1,
+        "hum": 52.7,
+        "light": 353,
+        "noise": 134,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-010": {
+        "ts": 1796353800000,
+        "temp": 24.1,
+        "hum": 52.4,
+        "light": 410,
+        "noise": 136,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-011": {
+        "ts": 1796353860000,
+        "temp": 24,
+        "hum": 52.6,
+        "light": 364,
+        "noise": 69,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-012": {
+        "ts": 1796353920000,
+        "temp": 24.1,
+        "hum": 53.1,
+        "light": 404,
+        "noise": 53,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-013": {
+        "ts": 1796353980000,
+        "temp": 24.2,
+        "hum": 54.5,
+        "light": 406,
+        "noise": 101,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-014": {
+        "ts": 1796354040000,
+        "temp": 24.2,
+        "hum": 53.8,
+        "light": 443,
+        "noise": 73,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-015": {
+        "ts": 1796354100000,
+        "temp": 24.2,
+        "hum": 53.3,
+        "light": 372,
+        "noise": 65,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-016": {
+        "ts": 1796354160000,
+        "temp": 24.4,
+        "hum": 54.5,
+        "light": 343,
+        "noise": 123,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-017": {
+        "ts": 1796354220000,
+        "temp": 24.3,
+        "hum": 51.6,
+        "light": 339,
+        "noise": 145,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-018": {
+        "ts": 1796354280000,
+        "temp": 24.4,
+        "hum": 51.6,
+        "light": 385,
+        "noise": 96,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-019": {
+        "ts": 1796354340000,
+        "temp": 24.5,
+        "hum": 54.5,
+        "light": 437,
+        "noise": 131,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-020": {
+        "ts": 1796354400000,
+        "temp": 24.5,
+        "hum": 52.1,
+        "light": 331,
+        "noise": 55,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-021": {
+        "ts": 1796354460000,
+        "temp": 24.3,
+        "hum": 53.5,
+        "light": 358,
+        "noise": 114,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-022": {
+        "ts": 1796354520000,
+        "temp": 24.6,
+        "hum": 52,
+        "light": 436,
+        "noise": 53,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-023": {
+        "ts": 1796354580000,
+        "temp": 24.7,
+        "hum": 51.5,
+        "light": 389,
+        "noise": 25,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-024": {
+        "ts": 1796354640000,
+        "temp": 24.6,
+        "hum": 54.7,
+        "light": 333,
+        "noise": 133,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-025": {
+        "ts": 1796354700000,
+        "temp": 24.8,
+        "hum": 53.3,
+        "light": 412,
+        "noise": 57,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-026": {
+        "ts": 1796354760000,
+        "temp": 24.6,
+        "hum": 53.3,
+        "light": 336,
+        "noise": 117,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-027": {
+        "ts": 1796354820000,
+        "temp": 24.8,
+        "hum": 53,
+        "light": 334,
+        "noise": 38,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-028": {
+        "ts": 1796354880000,
+        "temp": 24.6,
+        "hum": 53.8,
+        "light": 437,
+        "noise": 29,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-029": {
+        "ts": 1796354940000,
+        "temp": 24.9,
+        "hum": 55,
+        "light": 445,
+        "noise": 117,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-030": {
+        "ts": 1796355000000,
+        "temp": 24.7,
+        "hum": 53.9,
+        "light": 436,
+        "noise": 73,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-031": {
+        "ts": 1796355060000,
+        "temp": 24.8,
+        "hum": 54.5,
+        "light": 397,
+        "noise": 67,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-032": {
+        "ts": 1796355120000,
+        "temp": 24.9,
+        "hum": 52.3,
+        "light": 417,
+        "noise": 76,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-033": {
+        "ts": 1796355180000,
+        "temp": 24.8,
+        "hum": 54.9,
+        "light": 449,
+        "noise": 101,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-034": {
+        "ts": 1796355240000,
+        "temp": 25.1,
+        "hum": 51.8,
+        "light": 407,
+        "noise": 41,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-035": {
+        "ts": 1796355300000,
+        "temp": 25,
+        "hum": 54.1,
+        "light": 443,
+        "noise": 83,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-036": {
+        "ts": 1796355360000,
+        "temp": 25,
+        "hum": 51.7,
+        "light": 410,
+        "noise": 88,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-037": {
+        "ts": 1796355420000,
+        "temp": 25,
+        "hum": 54,
+        "light": 373,
+        "noise": 115,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-038": {
+        "ts": 1796355480000,
+        "temp": 25,
+        "hum": 53.2,
+        "light": 354,
+        "noise": 112,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-039": {
+        "ts": 1796355540000,
+        "temp": 25,
+        "hum": 53.6,
+        "light": 382,
+        "noise": 34,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-040": {
+        "ts": 1796355600000,
+        "temp": 25.2,
+        "hum": 54.7,
+        "light": 439,
+        "noise": 227,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-041": {
+        "ts": 1796355660000,
+        "temp": 25,
+        "hum": 54,
+        "light": 402,
+        "noise": 112,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-042": {
+        "ts": 1796355720000,
+        "temp": 25.1,
+        "hum": 51.5,
+        "light": 340,
+        "noise": 38,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-043": {
+        "ts": 1796355780000,
+        "temp": 25.1,
+        "hum": 53.4,
+        "light": 443,
+        "noise": 48,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-044": {
+        "ts": 1796355840000,
+        "temp": 25.2,
+        "hum": 53.7,
+        "light": 359,
+        "noise": 200,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-045": {
+        "ts": 1796355900000,
+        "temp": 25.3,
+        "hum": 53.7,
+        "light": 423,
+        "noise": 73,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-046": {
+        "ts": 1796355960000,
+        "temp": 25.2,
+        "hum": 51.9,
+        "light": 427,
+        "noise": 142,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-047": {
+        "ts": 1796356020000,
+        "temp": 25.5,
+        "hum": 53,
+        "light": 345,
+        "noise": 50,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-048": {
+        "ts": 1796356080000,
+        "temp": 25.3,
+        "hum": 51.3,
+        "light": 363,
+        "noise": 103,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-049": {
+        "ts": 1796356140000,
+        "temp": 25.5,
+        "hum": 55,
+        "light": 339,
+        "noise": 75,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-050": {
+        "ts": 1796356200000,
+        "temp": 24.8,
+        "hum": 42,
+        "light": 340,
+        "noise": 1,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-051": {
+        "ts": 1796356260000,
+        "temp": 24.9,
+        "hum": 45.7,
+        "light": 383,
+        "noise": 5,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-052": {
+        "ts": 1796356320000,
+        "temp": 25,
+        "hum": 45.4,
+        "light": 405,
+        "noise": 5,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-053": {
+        "ts": 1796356380000,
+        "temp": 25.1,
+        "hum": 44.3,
+        "light": 332,
+        "noise": 2,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-054": {
+        "ts": 1796356440000,
+        "temp": 25,
+        "hum": 44,
+        "light": 358,
+        "noise": 4,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-055": {
+        "ts": 1796356500000,
+        "temp": 25.1,
+        "hum": 44.5,
+        "light": 377,
+        "noise": 5,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-056": {
+        "ts": 1796356560000,
+        "temp": 25.2,
+        "hum": 46,
+        "light": 343,
+        "noise": 3,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-057": {
+        "ts": 1796356620000,
+        "temp": 25.3,
+        "hum": 45.9,
+        "light": 333,
+        "noise": 0,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-058": {
+        "ts": 1796356680000,
+        "temp": 25.1,
+        "hum": 45.5,
+        "light": 375,
+        "noise": 4,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-059": {
+        "ts": 1796356740000,
+        "temp": 25.4,
+        "hum": 45.1,
+        "light": 315,
+        "noise": 1,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-060": {
+        "ts": 1796356800000,
+        "temp": 25.3,
+        "hum": 42.4,
+        "light": 400,
+        "noise": 5,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-061": {
+        "ts": 1796356860000,
+        "temp": 25.3,
+        "hum": 44.8,
+        "light": 354,
+        "noise": 3,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-062": {
+        "ts": 1796356920000,
+        "temp": 25.4,
+        "hum": 44.3,
+        "light": 395,
+        "noise": 2,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-063": {
+        "ts": 1796356980000,
+        "temp": 25.4,
+        "hum": 43.7,
+        "light": 337,
+        "noise": 1,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-064": {
+        "ts": 1796357040000,
+        "temp": 25.4,
+        "hum": 42.9,
+        "light": 398,
+        "noise": 5,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-065": {
+        "ts": 1796357100000,
+        "temp": 25.4,
+        "hum": 44.7,
+        "light": 395,
+        "noise": 1,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-066": {
+        "ts": 1796357160000,
+        "temp": 25.4,
+        "hum": 45.7,
+        "light": 290,
+        "noise": 1,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-067": {
+        "ts": 1796357220000,
+        "temp": 25.5,
+        "hum": 42.1,
+        "light": 373,
+        "noise": 5,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-068": {
+        "ts": 1796357280000,
+        "temp": 25.4,
+        "hum": 42.8,
+        "light": 404,
+        "noise": 4,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-069": {
+        "ts": 1796357340000,
+        "temp": 25.5,
+        "hum": 42.5,
+        "light": 365,
+        "noise": 0,
+        "occupied": 0,
+        "lights": 0,
+        "fan": 0
+      },
+      "sample-070": {
+        "ts": 1796357400000,
+        "temp": 26.3,
+        "hum": 53.4,
+        "light": 420,
+        "noise": 40,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-071": {
+        "ts": 1796357460000,
+        "temp": 26.3,
+        "hum": 54.8,
+        "light": 396,
+        "noise": 96,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-072": {
+        "ts": 1796357520000,
+        "temp": 26.3,
+        "hum": 53.9,
+        "light": 402,
+        "noise": 37,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-073": {
+        "ts": 1796357580000,
+        "temp": 26.3,
+        "hum": 51.9,
+        "light": 400,
+        "noise": 55,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-074": {
+        "ts": 1796357640000,
+        "temp": 26.4,
+        "hum": 53.5,
+        "light": 428,
+        "noise": 54,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-075": {
+        "ts": 1796357700000,
+        "temp": 26.2,
+        "hum": 53.8,
+        "light": 379,
+        "noise": 120,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-076": {
+        "ts": 1796357760000,
+        "temp": 26.5,
+        "hum": 51.4,
+        "light": 440,
+        "noise": 85,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-077": {
+        "ts": 1796357820000,
+        "temp": 26.4,
+        "hum": 54.5,
+        "light": 425,
+        "noise": 112,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-078": {
+        "ts": 1796357880000,
+        "temp": 26.6,
+        "hum": 51.8,
+        "light": 416,
+        "noise": 44,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-079": {
+        "ts": 1796357940000,
+        "temp": 26.6,
+        "hum": 54.8,
+        "light": 337,
+        "noise": 34,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-080": {
+        "ts": 1796358000000,
+        "temp": 26.7,
+        "hum": 54.5,
+        "light": 445,
+        "noise": 58,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-081": {
+        "ts": 1796358060000,
+        "temp": 26.4,
+        "hum": 52.9,
+        "light": 397,
+        "noise": 42,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-082": {
+        "ts": 1796358120000,
+        "temp": 26.6,
+        "hum": 51.9,
+        "light": 337,
+        "noise": 30,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-083": {
+        "ts": 1796358180000,
+        "temp": 26.7,
+        "hum": 52.9,
+        "light": 427,
+        "noise": 112,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-084": {
+        "ts": 1796358240000,
+        "temp": 26.8,
+        "hum": 52.6,
+        "light": 404,
+        "noise": 141,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-085": {
+        "ts": 1796358300000,
+        "temp": 26.9,
+        "hum": 53.8,
+        "light": 402,
+        "noise": 121,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-086": {
+        "ts": 1796358360000,
+        "temp": 26.6,
+        "hum": 53.9,
+        "light": 408,
+        "noise": 77,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-087": {
+        "ts": 1796358420000,
+        "temp": 26.8,
+        "hum": 53,
+        "light": 345,
+        "noise": 33,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-088": {
+        "ts": 1796358480000,
+        "temp": 26.8,
+        "hum": 52.4,
+        "light": 354,
+        "noise": 102,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-089": {
+        "ts": 1796358540000,
+        "temp": 26.7,
+        "hum": 51,
+        "light": 430,
+        "noise": 129,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-090": {
+        "ts": 1796358600000,
+        "temp": 27,
+        "hum": 52.3,
+        "light": 378,
+        "noise": 134,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-091": {
+        "ts": 1796358660000,
+        "temp": 26.8,
+        "hum": 55,
+        "light": 355,
+        "noise": 102,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-092": {
+        "ts": 1796358720000,
+        "temp": 26.8,
+        "hum": 51.7,
+        "light": 421,
+        "noise": 115,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-093": {
+        "ts": 1796358780000,
+        "temp": 27.1,
+        "hum": 54.3,
+        "light": 368,
+        "noise": 80,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-094": {
+        "ts": 1796358840000,
+        "temp": 27,
+        "hum": 54.5,
+        "light": 434,
+        "noise": 106,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-095": {
+        "ts": 1796358900000,
+        "temp": 27.2,
+        "hum": 54.3,
+        "light": 428,
+        "noise": 236,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-096": {
+        "ts": 1796358960000,
+        "temp": 27.2,
+        "hum": 52.1,
+        "light": 415,
+        "noise": 64,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-097": {
+        "ts": 1796359020000,
+        "temp": 27,
+        "hum": 54.4,
+        "light": 409,
+        "noise": 123,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-098": {
+        "ts": 1796359080000,
+        "temp": 27.3,
+        "hum": 54.3,
+        "light": 335,
+        "noise": 53,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-099": {
+        "ts": 1796359140000,
+        "temp": 27.1,
+        "hum": 53.3,
+        "light": 427,
+        "noise": 100,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-100": {
+        "ts": 1796359200000,
+        "temp": 27.4,
+        "hum": 54.3,
+        "light": 355,
+        "noise": 92,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-101": {
+        "ts": 1796359260000,
+        "temp": 27.3,
+        "hum": 53.2,
+        "light": 420,
+        "noise": 87,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-102": {
+        "ts": 1796359320000,
+        "temp": 27.3,
+        "hum": 52,
+        "light": 414,
+        "noise": 118,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-103": {
+        "ts": 1796359380000,
+        "temp": 27.3,
+        "hum": 53.5,
+        "light": 396,
+        "noise": 138,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-104": {
+        "ts": 1796359440000,
+        "temp": 27.3,
+        "hum": 53.4,
+        "light": 399,
+        "noise": 101,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-105": {
+        "ts": 1796359500000,
+        "temp": 27.3,
+        "hum": 51.8,
+        "light": 344,
+        "noise": 65,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-106": {
+        "ts": 1796359560000,
+        "temp": 27.6,
+        "hum": 53.6,
+        "light": 377,
+        "noise": 67,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-107": {
+        "ts": 1796359620000,
+        "temp": 27.4,
+        "hum": 51.6,
+        "light": 336,
+        "noise": 82,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-108": {
+        "ts": 1796359680000,
+        "temp": 27.4,
+        "hum": 53.5,
+        "light": 378,
+        "noise": 80,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-109": {
+        "ts": 1796359740000,
+        "temp": 27.7,
+        "hum": 52.1,
+        "light": 366,
+        "noise": 40,
+        "occupied": 1,
+        "lights": 1,
+        "fan": 1
+      },
+      "sample-110": {
+        "ts": 1796359800000,
+        "temp": 27,
+        "hum": 42.8,
+        "light": 403,
+        "noise": 3,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-111": {
+        "ts": 1796359860000,
+        "temp": 27.1,
+        "hum": 45.1,
+        "light": 389,
+        "noise": 5,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-112": {
+        "ts": 1796359920000,
+        "temp": 27.1,
+        "hum": 42.5,
+        "light": 405,
+        "noise": 4,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-113": {
+        "ts": 1796359980000,
+        "temp": 27.2,
+        "hum": 44.3,
+        "light": 446,
+        "noise": 2,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-114": {
+        "ts": 1796360040000,
+        "temp": 27.3,
+        "hum": 42.1,
+        "light": 342,
+        "noise": 2,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-115": {
+        "ts": 1796360100000,
+        "temp": 27.3,
+        "hum": 45.6,
+        "light": 417,
+        "noise": 3,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-116": {
+        "ts": 1796360160000,
+        "temp": 27.1,
+        "hum": 44.1,
+        "light": 423,
+        "noise": 1,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-117": {
+        "ts": 1796360220000,
+        "temp": 27.3,
+        "hum": 44.7,
+        "light": 400,
+        "noise": 6,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-118": {
+        "ts": 1796360280000,
+        "temp": 27.2,
+        "hum": 42.1,
+        "light": 418,
+        "noise": 3,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      },
+      "sample-119": {
+        "ts": 1796360340000,
+        "temp": 27.3,
+        "hum": 44.8,
+        "light": 412,
+        "noise": 0,
+        "occupied": 0,
+        "lights": 1,
+        "fan": 0
+      }
+    }
+  }
+}
