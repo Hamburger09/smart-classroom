@@ -527,7 +527,7 @@ function checkAlerts(status) {
 }
 
 // Camera and object detection
-let model = null;
+let model = await cocoSsd.load();  // the AI model for detecting people
 let cameraStream = null;
 let cameraOn = false;
 let lastSentCount = null;
@@ -549,11 +549,7 @@ document.getElementById("camera-btn").addEventListener("click", () => {
 // starts the camera 
 async function startCamera() {
   try {
-    // 1. load the model (a few MB, only the first time)
-    if (!model) {
-      setText("camera-state", "Loading AI model...");
-      model = await cocoSsd.load();
-    }
+  
 
     // 2. ask the browser for the webcam
     setText("camera-state", "Starting camera...");
