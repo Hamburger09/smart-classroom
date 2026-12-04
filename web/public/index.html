@@ -10,7 +10,6 @@
     <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
   </head>
   <body>
-    <body>
       <h1>Smart Classroom</h1>
 
       <!-- shown when NOT logged in -->
@@ -85,34 +84,34 @@
               🔔 Alarm <b>--</b>
             </button>
           </div>
-          <div class="card">
-            <div class="card-head">
-              <h2>Voice assistant</h2>
-              <label>
-                <input type="checkbox" id="spoken-alerts"  />
-                Spoken alerts
-              </label>
-            </div>
-            <button id="voice-btn">🎤 Start voice control</button>
-            <p class="muted" id="voice-text">
-              Try: "turn on the lights", "open the window", "fan off", "status
-              report"
-            </p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <h2>Voice assistant</h2>
+            <label>
+              <input type="checkbox" id="spoken-alerts"  />
+              Spoken alerts
+            </label>
           </div>
+          <button id="voice-btn">🎤 Start voice control</button>
+          <p class="muted" id="voice-text">
+            Try: "turn on the lights", "open the window", "fan off", "status
+            report"
+          </p>
+        </div>
 
-          <div class="card">
-            <div class="card-head">
-              <h2>Camera · people counter</h2>
-              <span class="muted" id="camera-state">Off</span>
-            </div>
-            <div class="camera-box">
-              <video id="camera-video" playsinline muted></video>
-              <canvas id="camera-canvas"></canvas>
-            </div>
-            <div class="card-head">
-              <button id="camera-btn">📷 Start camera</button>
-              <span>People detected: <b id="people-count">-</b></span>
-            </div>
+        <div class="card">
+          <div class="card-head">
+            <h2>Camera · people counter</h2>
+            <span class="muted" id="camera-state">Off</span>
+          </div>
+          <div class="camera-box">
+            <video id="camera-video" playsinline muted></video>
+            <canvas id="camera-canvas"></canvas>
+          </div>
+          <div class="card-head">
+            <button id="camera-btn">📷 Start camera</button>
+            <span>People detected: <b id="people-count">-</b></span>
           </div>
         </div>
 
@@ -164,5 +163,4 @@
 
       <script type="module" src="app.js"></script>
     </body>
-  </body>
 </html>
