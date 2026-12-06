@@ -1,27 +1,4 @@
-// Smart Classroom Energy Saver - Arduino UNO (edge device)
-// Reads all sensors, controls all actuators, and talks to the NodeMCU
-// (Wi-Fi gateway) over a serial link. The same commands can also be typed
-// into the Serial Monitor for testing.
-//
-// Pin map:
-//   D2  DHT11 data              A0  photoresistor (with 10k to GND)
-//   D3  PIR OUT                 A1  sound sensor AO
-//   D4  ULN2003 IN1 (stepper)   A4  LCD SDA
-//   D5  ULN2003 IN2             A5  LCD SCL
-//   D7  ULN2003 IN3
-//   D8  ULN2003 IN4
-//   D9  servo signal (window)
-//   D10 RX  <- NodeMCU TX
-//   D11 TX  -> voltage divider -> NodeMCU RX
-//   D12 buzzer
-//   D13 classroom lights (2 LEDs)
-//
-// Commands (one per line):  LIGHT:1  FAN:0  WINDOW:1  BUZZER:0  AUTO:1  PEOPLE:3
-// Status sent every 2 s as one JSON line, e.g.
-//   {"temp":25.1,"hum":40.0,"light":813,"noise":12,"motion":1,"occupied":1,...}
-//
-// Libraries: DHT sensor library (Adafruit), LiquidCrystal I2C (Frank de Brabander),
-// Servo, Stepper, SoftwareSerial, Wire (built in)
+
 
 #include <DHT.h>
 #include <Servo.h>
@@ -49,14 +26,17 @@
 
 // ---------- automation thresholds (tune these with your own readings) ----------
 const int LIGHT_DARK = 400;           // below this the room is "dark"
-const float TEMP_FAN = 27.0;          // fan on at/above this temperature (C)
+const int LIGHT_GAP = 80;             // lights go off again only above LIGHT_DARK + LIGHT_GAP
+const float TEMP_FAN = 25.0;          // fan on at/above this temperature (C)
+const float TEMP_GAP = 1.0;           // fan goes off again only below TEMP_FAN - TEMP_GAP
 const float TEMP_WINDOW = 28.0;       // window opens at/above this temperature
 const float HUMIDITY_WINDOW = 60.0;   // ...or at/above this humidity (%)
-const int NOISE_LOUD = 150;           // noise alert level
+const int NOISE_LOUD = 20;           // noise alert level
 const unsigned long MOTION_HOLD = 30000;   // room counts as occupied 30 s after last motion
-const unsigned long PEOPLE_VALID = 10000;  // camera count is trusted for 10 s
+const unsigned long CAMERA_HOLD = 30000;  // room counts as occupied 30 s after the camera last saw someone
 const unsigned long REPORT_INTERVAL = 2000;
 const unsigned long NOISE_BEEP_GAP = 10000;
+const unsigned long SERVO_MOVE_TIME = 700;  // time the servo needs to reach its angle
 
 const int WINDOW_CLOSED = 20;  // servo angles that worked in the servo test
 const int WINDOW_OPEN = 110;
@@ -82,11 +62,15 @@ bool fanOn = false;
 bool windowOpen = false;
 bool buzzerOn = false;
 bool buzzerWasOn = false;
+bool motionSeen = false;      // no motion yet since power-up
+int servoAngle = -1;          // angle last sent to the servo (-1 = not moved yet)
 
 unsigned long lastMotionTime = 0;
-unsigned long lastPeopleUpdate = 0;
+unsigned long lastPersonSeen = 0;
+bool personSeen = false;      // camera has not seen anyone yet
 unsigned long lastReport = 0;
 unsigned long lastNoiseBeep = 0;
+unsigned long servoMovedAt = 0;
 
 // command buffers, one per input
 char usbBuffer[24];
@@ -103,7 +87,6 @@ void setup() {
   pinMode(BUZZER_PIN, OUTPUT);
 
   dht.begin();
-  windowServo.attach(SERVO_PIN);
   fanMotor.setSpeed(12);
 
   lcd.init();
@@ -124,6 +107,13 @@ void loop() {
   motion = digitalRead(PIR_PIN) == HIGH;
   if (motion) {
     lastMotionTime = millis();
+    motionSeen = true;
+  }
+
+  // switch the servo signal off once it has moved, so it does not twitch
+  // every time SoftwareSerial blocks interrupts while sending
+  if (windowServo.attached() && millis() - servoMovedAt > SERVO_MOVE_TIME) {
+    windowServo.detach();
   }
 
   if (millis() - lastReport >= REPORT_INTERVAL) {
@@ -174,8 +164,9 @@ int readNoise() {
 // occupied if the PIR saw motion recently OR the camera sees people.
 // The camera covers the PIR's weakness: people sitting still.
 bool isOccupied() {
-  bool recentMotion = millis() - lastMotionTime < MOTION_HOLD;
-  bool cameraSeesPeople = peopleCount > 0 && millis() - lastPeopleUpdate < PEOPLE_VALID;
+  // motionSeen stops the room counting as occupied for the first 30 s after power-up
+  bool recentMotion = motionSeen && millis() - lastMotionTime < MOTION_HOLD;
+  bool cameraSeesPeople = personSeen && millis() - lastPersonSeen < CAMERA_HOLD;
   return recentMotion || cameraSeesPeople;
 }
 
@@ -184,12 +175,30 @@ bool isOccupied() {
 void runAutomation() {
   bool occupied = isOccupied();
 
-  lightsOn = occupied && light < LIGHT_DARK;
-  fanOn = occupied && temperature >= TEMP_FAN;
+  // hysteresis: different on and off levels, so the lights do not flicker when
+  // the LEDs shine on the photoresistor, and the fan does not keep switching
+  // when the temperature sits right at the threshold
+  if (!occupied) {
+    lightsOn = false;
+  } else if (light < LIGHT_DARK) {
+    lightsOn = true;
+  } else if (light > LIGHT_DARK + LIGHT_GAP) {
+    lightsOn = false;
+  }
+
+  if (!occupied) {
+    fanOn = false;
+  } else if (temperature >= TEMP_FAN) {
+    fanOn = true;
+  } else if (temperature < TEMP_FAN - TEMP_GAP) {
+    fanOn = false;
+  }
   windowOpen = temperature >= TEMP_WINDOW || humidity >= HUMIDITY_WINDOW;
 
-  // short warning beep when the class is too loud (not more than once per 10 s)
-  if (occupied && noise > NOISE_LOUD && millis() - lastNoiseBeep > NOISE_BEEP_GAP) {
+  // short warning beep when the class is too loud (not more than once per 10 s).
+  // Skipped while the alarm is on, otherwise the beep would replace the alarm tone
+  // and the alarm would go silent after 300 ms.
+  if (!buzzerOn && occupied && noise > NOISE_LOUD && millis() - lastNoiseBeep > NOISE_BEEP_GAP) {
     tone(BUZZER_PIN, 1500, 300);
     lastNoiseBeep = millis();
   }
@@ -199,7 +208,15 @@ void runAutomation() {
 
 void applyOutputs() {
   digitalWrite(LIGHT_PIN, lightsOn ? HIGH : LOW);
-  windowServo.write(windowOpen ? WINDOW_OPEN : WINDOW_CLOSED);
+
+  // only move the servo when the window state changes
+  int angle = windowOpen ? WINDOW_OPEN : WINDOW_CLOSED;
+  if (angle != servoAngle) {
+    windowServo.attach(SERVO_PIN);
+    windowServo.write(angle);
+    servoAngle = angle;
+    servoMovedAt = millis();
+  }
 
   if (!fanOn) {
     releaseFan();
@@ -251,12 +268,18 @@ void handleCommand(char *command) {
 
   if (strcmp(name, "PEOPLE") == 0) {
     peopleCount = value;
-    lastPeopleUpdate = millis();
+    // remember WHEN someone was last seen. A single frame with 0 people, or a
+    // lost message, then no longer turns the lights off straight away
+    if (value > 0) {
+      lastPersonSeen = millis();
+      personSeen = true;
+    }
     return;  // camera data is just an input, no need to answer
   }
 
   if (strcmp(name, "AUTO") == 0) {
     autoMode = value == 1;
+    if (autoMode) runAutomation();  // take over straight away, not after up to 2 s
   } else if (strcmp(name, "LIGHT") == 0) {
     lightsOn = value == 1;
     autoMode = false;  // manual control switches automation off

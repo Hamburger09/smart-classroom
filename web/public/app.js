@@ -114,7 +114,7 @@ function showStatus(status) {
   setText("light-sub", status.light < 400 ? "Dark" : "Bright");
 
   setText("noise", status.noise);
-  if (status.noise >= 150) {
+  if (status.noise >= 50) {  // same level as NOISE_LOUD on the UNO
     setText("noise-sub", "Too loud");
   } else if (status.noise >= 20) {
     setText("noise-sub", "Talking");
