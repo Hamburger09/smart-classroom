@@ -1,0 +1,2 @@
+Live dashboard: https://smart-classroom-dilshod.netlify.app/ 
+Circuit diagram: https://app.cirkitdesigner.com/project/2810f512-73c1-4ad9-8cc6-6fb92ced98ab
